@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ziyad Kazi
 
-I'm a first-year **AI & Math** student at Rice University with a passion for building intelligent systems that solve real problems. Whether it's detecting fraud, personalizing learning, or creating meaningful connections, I'm driven to use technology to make a positive impact.
+I'm a student at Rice University studying **AI & Math**  with a passion for building intelligent systems that solve real problems. Whether it's detecting fraud, personalizing learning, or creating meaningful connections, I'm driven to use technology to make a positive impact.
 
 ## 💡 About Me
 
