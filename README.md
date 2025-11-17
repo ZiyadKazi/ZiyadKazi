@@ -44,7 +44,7 @@ Building an AI-powered LMS that delivers personalized learning paths for GED lea
 Developing a deep learning model using neural networks and anomaly detection techniques for financial security applications
 
 **Los Angeles Airbnb Price Analysis** | *Data Science DEEP Program*  
-Analyzing 30,000+ Airbnb listings to identify pricing patterns and build predictive models using neighborhood characteristics, room types, and availability metrics
+Analyzing 45,000+ Airbnb listings to identify pricing patterns and build predictive models using neighborhood characteristics, room types, and availability metrics
 
 ## 🌱 Currently Learning
 
